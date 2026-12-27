@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--head-->
+<meta name="theme-color" content="#0b2340">
+<link rel="preload" as="image" href="/src/assets/hero-tall.webp" media="(max-aspect-ratio: 1/1)">
+<link rel="preload" as="image" href="/src/assets/hero-wide.webp" media="(min-aspect-ratio: 1/1)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b2340'/%3E%3Cpath d='M5 9h22v14H5z' fill='%23dba23a'/%3E%3Cpath d='M9 12v8m4.7-8v8m4.7-8v8M23 12v8' stroke='%230b2340' stroke-width='1.6'/%3E%3C/svg%3E">
+</head>
+<body>
+<picture class="poster" id="poster" aria-hidden="true"><source srcset="/src/assets/hero-tall.webp" media="(max-aspect-ratio: 1/1)"><img src="/src/assets/hero-wide.webp" alt=""></picture>
+<canvas id="stage" aria-hidden="true"></canvas>
+<!--page-->
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

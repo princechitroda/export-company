@@ -1,0 +1,16 @@
+:root {
+  --navy: #0b2340; /* the hull */
+  --deep: #06182d; /* open water */
+  --gold: #dba23a; /* the container */
+  --paper: #e8eef1; /* sea mist */
+  --white: #fbfdfe;
+  --slate: #4a6078;
+
+  --sans: 'Archivo Variable', 'Arial', sans-serif;
+  --display: clamp(2.5rem, 5.6vw, 6rem);
+  --title: clamp(2rem, 3.9vw, 3.9rem);
+  --gutter: clamp(20px, 5vw, 84px);
+  --space: clamp(84px, 11vw, 168px);
+  --line: color-mix(in srgb, currentColor 22%, transparent);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
